@@ -1,0 +1,13 @@
+{
+  "name": "loxor-auto-reply-bot",
+  "version": "1.0.0",
+  "description": "Facebook Messenger AI auto-reply bot for Loxor page",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "axios": "^1.6.0"
+  }
+}
